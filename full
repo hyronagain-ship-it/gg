@@ -1,0 +1,1211 @@
+[21:52:23] [main/INFO]: Loading Minecraft 1.19.2 with Fabric Loader 0.18.4
+[21:52:27] [main/INFO]: Loading 227 mods:
+	- ambientsounds 5.2.13
+	- antighost 1.19.1-fabric0.58.5-1.1.5
+	   \-- crowdin-translate 1.4+1.19
+	- appleskin 2.5.1+mc1.19
+	- architectury 6.6.92
+	- bclib 2.1.8
+	- bettercombat 1.7.1+1.19
+	- betterdeserttemples 1.19.2-Fabric-2.2.2
+	   \-- org_reflections_reflections 0.10.2
+	- betterdungeons 1.19.2-Fabric-3.2.1
+	- betterend 2.1.7
+	- betterendisland 1.19.2-Fabric-1.0
+	- betterf3 4.0.1
+	   \-- cloth-config 8.2.88
+	        \-- cloth-basic-math 0.6.1
+	- betterfortresses 1.19.2-Fabric-1.0.6
+	- betterjungletemples 1.19.2-Fabric-1.0.1
+	- bettermineshafts 1.19.2-Fabric-3.2.1
+	- betternether 7.1.5
+	- betteroceanmonuments 1.19.2-Fabric-2.1.1
+	- betterstrongholds 1.19.2-Fabric-3.2.0
+	- betterwitchhuts 1.19.2-Fabric-2.1.0
+	- block-expansion 1.2.6
+	- blockus 2.5.11+1.19.2
+	   \-- terraform-wood-api-v1 4.2.0
+	- blur 2.6.0
+	   |-- midnightlib 0.5.2
+	   \-- satin 1.8.0
+	- bookshelf 16.3.20
+	- cardinal-components 5.0.2
+	   |-- cardinal-components-base 5.0.2
+	   |-- cardinal-components-block 5.0.2
+	   |-- cardinal-components-chunk 5.0.2
+	   |-- cardinal-components-entity 5.0.2
+	   |-- cardinal-components-item 5.0.2
+	   |-- cardinal-components-level 5.0.2
+	   |-- cardinal-components-scoreboard 5.0.2
+	   \-- cardinal-components-world 5.0.2
+	- clumps 9.0.0+14
+	- collective 7.64
+	- continuity 2.0.2+1.19
+	- creativecore 2.9.3
+	- creeperoverhaul 2.0.9
+	- cupboard 1.19.2-2.6
+	- darkness 2.0.101
+	- debugify 2.8.0
+	- dynamic_fps 3.11.3
+	   \-- net_lostluma_battery 2.0.0
+	- emi 1.1.22+1.19.2+fabric
+	- endermanoverhaul 0.0.0
+	- ephemera 0.2.1
+	   |-- reach-entity-attributes 2.3.0
+	   \-- serialization_hooks 0.3.24
+	- exordium 1.0.2-mc1.19.2
+	- explorify 1.6.2
+	- fabric-api 0.77.0+1.19.2
+	   |-- fabric-api-base 0.4.15+8f4e8eb390
+	   |-- fabric-api-lookup-api-v1 1.6.14+93d8cb8290
+	   |-- fabric-biome-api-v1 9.1.1+16f1e31390
+	   |-- fabric-block-api-v1 1.0.2+e415d50e90
+	   |-- fabric-blockrenderlayer-v1 1.1.25+cafc6e8e90
+	   |-- fabric-client-tags-api-v1 1.0.5+b35fea8390
+	   |-- fabric-command-api-v1 1.2.16+f71b366f90
+	   |-- fabric-command-api-v2 2.2.1+413cbbc790
+	   |-- fabric-commands-v0 0.2.33+df3654b390
+	   |-- fabric-containers-v0 0.1.42+df3654b390
+	   |-- fabric-content-registries-v0 3.5.2+7c6cd14d90
+	   |-- fabric-convention-tags-v1 1.3.0+4bc6e26290
+	   |-- fabric-crash-report-info-v1 0.2.8+aeb40ebe90
+	   |-- fabric-data-generation-api-v1 5.3.9+413cbbc790
+	   |-- fabric-dimensions-v1 2.1.35+0d0f210290
+	   |-- fabric-entity-events-v1 1.5.4+9244241690
+	   |-- fabric-events-interaction-v0 0.4.34+562bff6e90
+	   |-- fabric-events-lifecycle-v0 0.2.36+df3654b390
+	   |-- fabric-game-rule-api-v1 1.0.24+b6b6abb490
+	   |-- fabric-item-api-v1 1.6.6+b7d1888890
+	   |-- fabric-item-groups-v0 0.3.39+9244241690
+	   |-- fabric-key-binding-api-v1 1.0.25+5c4fce2890
+	   |-- fabric-keybindings-v0 0.2.23+df3654b390
+	   |-- fabric-lifecycle-events-v1 2.2.4+1b46dc7890
+	   |-- fabric-loot-api-v2 1.1.13+83a8659290
+	   |-- fabric-loot-tables-v1 1.1.16+9e7660c690
+	   |-- fabric-message-api-v1 5.0.7+93d8cb8290
+	   |-- fabric-mining-level-api-v1 2.1.24+33fbc73890
+	   |-- fabric-models-v0 0.3.21+c6af733c90
+	   |-- fabric-networking-api-v1 1.2.12+def3f86d90
+	   |-- fabric-networking-v0 0.3.29+df3654b390
+	   |-- fabric-object-builder-api-v1 4.2.2+d8ef690890
+	   |-- fabric-particles-v1 1.1.0+ee641e7390
+	   |-- fabric-recipe-api-v1 1.0.2+413cbbc790
+	   |-- fabric-registry-sync-v0 0.9.33+9244241690
+	   |-- fabric-renderer-api-v1 1.2.1+1adbf27790
+	   |-- fabric-renderer-indigo 0.8.0+1adbf27790
+	   |-- fabric-renderer-registries-v1 3.2.25+df3654b390
+	   |-- fabric-rendering-data-attachment-v1 0.3.19+6e0787e690
+	   |-- fabric-rendering-fluids-v1 3.0.11+4d0d570390
+	   |-- fabric-rendering-v0 1.1.28+df3654b390
+	   |-- fabric-rendering-v1 1.13.0+526f2c6790
+	   |-- fabric-resource-conditions-api-v1 2.1.2+aae9039d90
+	   |-- fabric-resource-loader-v0 0.8.4+edbdcddb90
+	   |-- fabric-screen-api-v1 1.0.32+4d0d570390
+	   |-- fabric-screen-handler-api-v1 1.3.8+1cc24b1b90
+	   |-- fabric-sound-api-v1 1.0.2+c4f28df590
+	   |-- fabric-textures-v0 1.0.24+aeb40ebe90
+	   |-- fabric-transfer-api-v1 2.1.6+413cbbc790
+	   \-- fabric-transitive-access-wideners-v1 1.3.3+08b73de490
+	- fabric-language-kotlin 1.13.2+kotlin.2.1.20
+	   |-- org_jetbrains_kotlin_kotlin-reflect 2.1.20
+	   |-- org_jetbrains_kotlin_kotlin-stdlib 2.1.20
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.1.20
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.1.20
+	   |-- org_jetbrains_kotlinx_atomicfu-jvm 0.27.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.10.1
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.10.1
+	   |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.6.2
+	   |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.7.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.7.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.8.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.8.0
+	   \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.8.0
+	- fabricloader 0.18.4
+	   \-- mixinextras 0.5.0
+	- fallingleaves 1.13.0+1.19.2
+	- ferritecore 5.0.3
+	- firstperson 2.4.9
+	- forgeconfigapiport 4.2.11
+	- fpsreducer 1.19.2-2.1
+	- framework 0.6.16
+	   |-- com_electronwill_night-config_core 3.6.6
+	   |-- com_electronwill_night-config_toml 3.6.6
+	   \-- org_javassist_javassist 3.29.2-GA
+	- ftblibrary 1902.4.1-build.236
+	- ftbquests 1902.5.10-build.497
+	   \-- team_reborn_energy 2.2.0
+	- ftbteams 1902.2.14-build.123
+	- fwaystones 3.0.8+mc1.19.2
+	- geckolib3 3.1.40
+	   \-- com_eliotlash_mclib_mclib 20
+	- gpu_tape 1.0.5.1
+	- hex_circus 1.1.2
+	- hexal 0.2.19
+	   |-- fiber 0.23.0-2
+	   |-- lib39-core 1.5.0-pre2+1.19.2
+	   |-- lib39-phantom 1.5.0-pre2+1.19.2
+	   \-- serialization_hooks 0.3.24
+	- hexcasting 0.10.3
+	   |-- reach-entity-attributes 2.3.0
+	   \-- serialization_hooks 0.3.24
+	- hexconjuring 1.0.1
+	   |-- reach-entity-attributes 2.3.0
+	   \-- serialization_hooks 0.3.24
+	- hexgloop 1.19.2-0.2.0
+	   |-- org_jblas_jblas 1.2.5
+	   |-- org_joml_joml 1.10.5
+	   |-- reach-entity-attributes 2.3.0
+	   \-- serialization_hooks 0.3.24
+	- hexkeys 0.1.3
+	   |-- reach-entity-attributes 2.3.0
+	   \-- serialization_hooks 0.3.24
+	- hexlink 2.3.3
+	- hexresearch 1.0.1
+	   |-- reach-entity-attributes 2.3.0
+	   \-- serialization_hooks 0.3.24
+	- hexstuff 0.3.0
+	   |-- com_google_re2j_re2j 1.7
+	   |-- reach-entity-attributes 2.3.0
+	   \-- serialization_hooks 0.3.24
+	- hextweaks 3.2.3
+	- hexxyattributes 1.1
+	   |-- reach-entity-attributes 2.3.0
+	   \-- serialization_hooks 0.3.24
+	- immediatelyfast 1.4.0+1.19.2
+	   \-- net_lenni0451_reflect 1.3.4
+	- ingotcraft 1.19.2-2.4.10-fabric
+	- iris 1.6.11
+	   |-- io_github_douira_glsl-transformer 2.0.0-pre13
+	   |-- org_anarres_jcpp 1.4.14
+	   \-- org_antlr_antlr4-runtime 4.11.1
+	- itemfilters 1902.2.9-build.51
+	- jade 8.7.3
+	- java 17
+	- journeymap 5.9.8
+	   \-- journeymap-api-fabric 1.19.1-1.9-fabric-SNAPSHOT
+	- justzoom 2.1.0
+	- konkrete 1.8.0
+	- lambdynlights 2.2.0+1.19.2
+	   |-- pride 1.1.2+1.19
+	   \-- spruceui 4.1.0+1.19.2
+	- lanishextendedstaves 0.2.0
+	   |-- reach-entity-attributes 2.3.0
+	   \-- serialization_hooks 0.3.24
+	- lazydfu 0.1.3
+	- lithium 0.11.1
+	- lootintegrations 1.19.2-4.0
+	- lootintegrations_yungs 1
+	- lootr 0.4.29.72
+	- magic_vibe_decorations 1.10.0
+	- magistuarmory 9.17
+	- magistuarmoryaddon 1.22
+	- memoryleakfix 1.1.5
+	- mimic 1.2.38
+	- minecraft 1.19.2
+	- modernfix 5.18.1+mc1.19.2
+	- modmenu 4.2.0-beta.2
+	- mvs 4.1.4-1.19.2-fabric
+	- naturalist 4.0.3
+	   \-- cloth-config 8.2.88
+	        \-- cloth-basic-math 0.6.1
+	- notenoughanimations 1.9.3
+	- oneironaut 0.4.0
+	   |-- reach-entity-attributes 2.3.0
+	   \-- serialization_hooks 0.3.24
+	- owo 0.9.3+1.19
+	   \-- blue_endless_jankson 1.2.1
+	- packedup 1.1.0
+	- patchouli 1.19.2-77-FABRIC
+	   \-- fiber 0.23.0-2
+	- paucal 0.5.0
+	   \-- fiber 0.23.0-2
+	- pehkui 3.8.3+1.14.4-1.21
+	   \-- kanos_config 0.4.1+1.14.4-1.19.4
+	- player-animator 1.0.2
+	- reeses-sodium-options 1.6.4+mc1.19.2-build.93
+	- regions_unexplored 0.4.1+1.19.2
+	- resourcefulconfig 1.0.20
+	- resourcefullib 1.1.24
+	- retraining 1.2.1
+	- seafoamsdyeableblocks 1.3.0
+	- simplyswords 1.47.0-1.19.2
+	- slavicarmory 1.5
+	- smallships 2.0.0-b1.3.1
+	- smoothswapping 0.9.2
+	- sodium 0.4.4+build.18
+	- sodium-extra 0.4.16+mc1.19.2-build.90
+	   \-- caffeineconfig 1.0.0+1.17
+	- sound_physics_remastered 1.19.2-1.4.5
+	- stackrefill 4.4
+	- starlight 1.1.1+fabric.ae22326
+	- structory 1.0.1
+	- supermartijn642configlib 1.1.8+a
+	- supermartijn642corelib 1.1.18+a
+	- t_and_t 1.10
+	- terrablender 2.0.1.166
+	- trinkets 3.4.2
+	- wnboi 0.0.4
+	- yet-another-config-lib 2.2.0-for-1.19.2
+	- yigd 1.4.9
+	- yungsapi 1.19.2-Fabric-3.8.10
+	- yungsbridges 1.19.2-Fabric-3.1.0
+	- yungsextras 1.19.2-Fabric-3.1.0
+[21:52:33] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/hyron/AppData/Roaming/ElyPrismLauncher/libraries/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+[21:52:33] [main/INFO]: Compatibility level set to JAVA_16
+[21:52:33] [main/INFO]: Compatibility level set to JAVA_17
+[21:52:36] [main/INFO]: Preloading Debugify
+[21:52:36] [main/WARN]: Reference map 'endermanoverhaul-fabric-1.19.2-fabric-refmap.json' for endermanoverhaul.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:36] [main/WARN]: Reference map 'ephemera-fabric-1.19.2-fabric-refmap.json' for ephemera.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:36] [main/INFO]: OptiFine was NOT detected.
+[21:52:36] [main/INFO]: OptiFabric was NOT detected.
+[21:52:36] [main/WARN]: Reference map 'hexconjuring-fabric-1.19.2-fabric-refmap.json' for hexconjuring.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:36] [main/WARN]: Reference map 'hexkeys-fabric-1.19.2-fabric-refmap.json' for hexkeys.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:36] [main/WARN]: Reference map 'hextweaks-fabric-refmap.json' for hextweaks.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:37] [main/WARN]: Reference map 'lanishextendedstaves-fabric-1.19.2-fabric-refmap.json' for lanishextendedstaves.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:37] [main/INFO]: Loaded configuration file for Lithium: 114 options available, 1 override(s) found
+[21:52:37] [main/WARN]: Reference map 'memoryleakfix-fabric-1.17+-fabric-refmap.json' for memoryleakfix-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:38] [main/INFO]: Loaded configuration file for ModernFix 5.18.1+mc1.19.2: 61 options available, 1 override(s) found
+[21:52:38] [main/WARN]: Option 'mixin.bugfix.item_cache_flag' overriden (by mods [lithium]) to 'false'
+[21:52:38] [main/INFO]: Applying Nashorn fix
+[21:52:38] [main/WARN]: [Satin] Sodium is present, custom block renders may not work
+[21:52:38] [main/WARN]: Reference map 'simplyswords-common-refmap.json' for simplyswords-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:38] [main/WARN]: Reference map 'smoothswapping-fabric-refmap.json' for smoothswapping.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:38] [main/INFO]: Loaded configuration file for Sodium: 29 options available, 1 override(s) found
+[21:52:38] [main/INFO]: Loaded configuration file for Sodium Extra: 28 options available, 0 override(s) found
+[21:52:38] [main/WARN]: Reference map 'supermartijn642configlib.mixins.refmap.json' for supermartijn642configlib.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:38] [main/WARN]: Reference map 'yungsextras.refmap.json' for yungsextras.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:38] [main/WARN]: Reference map 'yungsextras.refmap.json' for yungsextras_fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:52:44] [main/WARN]: Force disabled MC-121772 because it only applies to OS: MAC
+[21:52:44] [main/WARN]: Force disabled MC-122477 because it only applies to OS: LINUX
+[21:52:44] [main/WARN]: Force disabled MC-162253 because it's conflicting with: starlight
+[21:52:44] [main/WARN]: Force disabled MC-165595 because it's conflicting with: sodium-extra
+[21:52:44] [main/WARN]: Force disabled MC-22882 because it only applies to OS: MAC
+[21:52:44] [main/WARN]: Force disabled MC-228976 because it's conflicting with: lithium
+[21:52:44] [main/WARN]: Error loading class: mezz/jei/library/load/PluginCaller (java.lang.ClassNotFoundException: mezz/jei/library/load/PluginCaller)
+[21:52:47] [main/INFO]: bre2el.fpsreducer.mixin.MinecraftClientMixin will be applied.
+[21:52:47] [main/INFO]: bre2el.fpsreducer.mixin.KeyboardMixin will be applied.
+[21:52:47] [main/INFO]: bre2el.fpsreducer.mixin.RenderSystemMixin will be applied.
+[21:52:47] [main/INFO]: bre2el.fpsreducer.mixin.WindowMixin will NOT be applied because OptiFine was NOT detected.
+[21:52:47] [main/WARN]: Error loading class: net/vulkanmod/gl/GlFramebuffer (java.lang.ClassNotFoundException: net/vulkanmod/gl/GlFramebuffer)
+[21:52:47] [main/WARN]: @Mixin target net.vulkanmod.gl.GlFramebuffer was not found gpu_tape.mixins.json:vulkan.GlFramebufferMixin from mod gpu_tape
+[21:52:49] [main/WARN]: Force-disabling mixin 'alloc.blockstate.StateMixin' as rule 'mixin.alloc.blockstate' (added by mods [ferritecore]) disables it and children
+[21:52:50] [main/WARN]: Error loading class: fr/catcore/server/translations/api/resource/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: fr/catcore/server/translations/api/resource/language/SystemDelegatedLanguage)
+[21:52:51] [main/WARN]: Error loading class: nourl/mythicmetals/abilities/Abilities (java.lang.ClassNotFoundException: nourl/mythicmetals/abilities/Abilities)
+[21:52:51] [main/WARN]: @Mixin target nourl.mythicmetals.abilities.Abilities was not found simplyswords.mixins.json:MythicMetalsAbilityMixin from mod simplyswords
+[21:52:51] [main/WARN]: Error loading class: nourl/mythicmetals/MythicMetals (java.lang.ClassNotFoundException: nourl/mythicmetals/MythicMetals)
+[21:52:51] [main/WARN]: @Mixin target nourl.mythicmetals.MythicMetals was not found simplyswords.mixins.json:MythicMetalsInitMixin from mod simplyswords
+[21:52:51] [main/WARN]: Force-disabling mixin 'features.sky.MixinWorldRenderer' as rule 'mixin.features.sky' (added by mods [iris]) disables it and children
+[21:52:51] [main/WARN]: Error loading class: draylar/magna/api/MagnaTool (java.lang.ClassNotFoundException: draylar/magna/api/MagnaTool)
+[21:52:51] [main/WARN]: Error loading class: io/github/apace100/apoli/power/KeepInventoryPower (java.lang.ClassNotFoundException: io/github/apace100/apoli/power/KeepInventoryPower)
+[21:52:51] [main/WARN]: Error loading class: com/tiviacz/travelersbackpack/compat/trinkets/TravelersBackpackTrinket (java.lang.ClassNotFoundException: com/tiviacz/travelersbackpack/compat/trinkets/TravelersBackpackTrinket)
+[21:52:51] [main/WARN]: Error loading class: twilightforest/util/EntityUtil (java.lang.ClassNotFoundException: twilightforest/util/EntityUtil)
+[21:52:51] [main/INFO]: [MemoryLeakFix] Will be applying 4 memory leak fixes!
+[21:52:51] [main/INFO]: [MemoryLeakFix] Currently enabled memory leak fixes: [targetEntityLeak, entityMemoriesLeak, biomeTemperatureLeak, hugeScreenshotLeak]
+[21:52:53] [main/WARN]: Error loading class: net/coderbot/iris/layer/IrisRenderTypeWrapper (java.lang.ClassNotFoundException: net/coderbot/iris/layer/IrisRenderTypeWrapper)
+[21:52:53] [main/WARN]: @Mixin target net.coderbot.iris.layer.IrisRenderTypeWrapper was not found mixins.satin.client.json:iris.IrisRenderLayerWrapperMixin from mod satin
+[21:52:53] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[21:53:10] [main/WARN]: Method overwrite conflict for method_21740 in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by me.jellysquid.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
+[21:53:10] [main/INFO]: [bclib] Added Config bclib.generator to auto sync (file hash)
+[21:53:10] [main/INFO]: [bclib] Added Config bclib.main to auto sync (content diff)
+[21:53:10] [main/INFO]: [bclib] Added Config bclib.recipes to auto sync (file hash)
+[21:53:10] [main/INFO]: [bclib] Added Config bclib.biomes to auto sync (file hash)
+[21:53:13] [main/INFO]: Injecting BlockStateBase cache population hook into getNeighborPathNodeType from me.jellysquid.mods.lithium.mixin.ai.pathing.AbstractBlockStateMixin
+[21:53:13] [main/INFO]: Injecting BlockStateBase cache population hook into getPathNodeType from me.jellysquid.mods.lithium.mixin.ai.pathing.AbstractBlockStateMixin
+[21:53:13] [main/INFO]: Injecting BlockStateBase cache population hook into getOpacityIfCached from ca.spottedleaf.starlight.mixin.common.blockstate.BlockStateBaseMixin
+[21:53:13] [main/INFO]: Injecting BlockStateBase cache population hook into method_26229 from me.jellysquid.mods.lithium.mixin.block.flatten_states.AbstractBlockStateMixin
+[21:53:13] [main/INFO]: Injecting BlockStateBase cache population hook into isConditionallyFullOpaque from ca.spottedleaf.starlight.mixin.common.blockstate.BlockStateBaseMixin
+[21:53:13] [main/INFO]: Injecting BlockStateBase cache population hook into getAllFlags from me.jellysquid.mods.lithium.mixin.util.block_tracking.AbstractBlockStateMixin
+[21:53:31] [main/INFO]: [bclib] Make sure features are loaded from terrablender
+BCLib - Nether BiomeSource (381eb99)
+    biomes     = 5
+    namespaces = minecraft(5)
+    seed       = 0
+    height     = 128
+    config     = BCLibNetherBiomeSourceConfig{mapVersion=square, useVerticalBiomes=true, amplified=false, biomeSize=256, biomeSizeVertical=86}
+[21:53:31] [main/INFO]: [bclib] Make sure features are loaded from terrablender
+BCLib - The End BiomeSource (5fe11c40)
+    biomes     = 5
+    namespaces = minecraft(5)
+    seed       = 0
+    height     = 128
+    deciders   = 0
+    config     = BCLEndBiomeSourceConfig{mapVersion=square, generatorVersion=paulevs, withVoidBiomes=true, innerVoidRadiusSquared=1048576, voidBiomesSize=256, centerBiomesSize=256, landBiomesSize=256, barrensBiomesSize=256}
+[21:53:31] [main/INFO]: [bclib] Make sure features are loaded from terrablender
+BCLib - Nether BiomeSource (53319879)
+    biomes     = 5
+    namespaces = minecraft(5)
+    seed       = 0
+    height     = 128
+    config     = BCLibNetherBiomeSourceConfig{mapVersion=hex, useVerticalBiomes=true, amplified=false, biomeSize=1024, biomeSizeVertical=172}
+[21:53:31] [main/INFO]: [bclib] Make sure features are loaded from terrablender
+BCLib - The End BiomeSource (19cad31e)
+    biomes     = 5
+    namespaces = minecraft(5)
+    seed       = 0
+    height     = 128
+    deciders   = 0
+    config     = BCLEndBiomeSourceConfig{mapVersion=hex, generatorVersion=paulevs, withVoidBiomes=true, innerVoidRadiusSquared=1048576, voidBiomesSize=512, centerBiomesSize=256, landBiomesSize=1024, barrensBiomesSize=512}
+[21:53:31] [main/INFO]: [bclib] Make sure features are loaded from terrablender
+BCLib - Nether BiomeSource (428d5eb8)
+    biomes     = 5
+    namespaces = minecraft(5)
+    seed       = 0
+    height     = 256
+    config     = BCLibNetherBiomeSourceConfig{mapVersion=hex, useVerticalBiomes=true, amplified=true, biomeSize=256, biomeSizeVertical=128}
+[21:53:31] [main/INFO]: [bclib] Make sure features are loaded from terrablender
+BCLib - The End BiomeSource (25539a73)
+    biomes     = 5
+    namespaces = minecraft(5)
+    seed       = 0
+    height     = 128
+    deciders   = 0
+    config     = BCLEndBiomeSourceConfig{mapVersion=hex, generatorVersion=paulevs, withVoidBiomes=true, innerVoidRadiusSquared=1048576, voidBiomesSize=256, centerBiomesSize=256, landBiomesSize=256, barrensBiomesSize=256}
+[21:53:31] [main/INFO]: [bclib] Make sure features are loaded from terrablender
+BCLib - Nether BiomeSource (27f546)
+    biomes     = 5
+    namespaces = minecraft(5)
+    seed       = 0
+    height     = 128
+    config     = BCLibNetherBiomeSourceConfig{mapVersion=hex, useVerticalBiomes=true, amplified=false, biomeSize=256, biomeSizeVertical=86}
+[21:53:31] [main/INFO]: [bclib] Make sure features are loaded from terrablender
+BCLib - The End BiomeSource (186eae52)
+    biomes     = 5
+    namespaces = minecraft(5)
+    seed       = 0
+    height     = 128
+    deciders   = 0
+    config     = BCLEndBiomeSourceConfig{mapVersion=hex, generatorVersion=paulevs, withVoidBiomes=true, innerVoidRadiusSquared=1048576, voidBiomesSize=256, centerBiomesSize=256, landBiomesSize=256, barrensBiomesSize=256}
+[21:53:36] [main/INFO]: Vanilla bootstrap took 28300 milliseconds
+[21:53:37] [main/INFO]: [bclib] Added Config betternether.main to auto sync (file hash)
+[21:53:37] [main/INFO]: [bclib] Added Config betternether.generator to auto sync (file hash)
+[21:53:37] [main/INFO]: [bclib] Added Config betternether.blocks to auto sync (file hash)
+[21:53:37] [main/INFO]: [bclib] Added Config betternether.items to auto sync (file hash)
+[21:53:37] [main/INFO]: [bclib] Added Config betternether.biomes to auto sync (file hash)
+[21:53:37] [main/INFO]: [bclib] Added Config betternether.mobs to auto sync (file hash)
+[21:53:37] [main/INFO]: [bclib] Added Config betternether.recipes to auto sync (file hash)
+[21:53:42] [Render thread/INFO]: Environment: authHost='https://authserver.ely.by/auth', accountsHost='https://account.ely.by/api/mojang', sessionHost='https://account.ely.by/api/authlib-injector/sessionserver', servicesHost='https://account.ely.by/api/mojang/services', name='ELY'
+[21:53:42] [Render thread/INFO]: Setting user: HyronST
+[21:53:42] [Render thread/INFO]: Bypassed Mojang DFU
+[21:53:43] [Render thread/INFO]: Loaded config for: cupboard.json
+[21:53:44] [Render thread/INFO]: Reflections took 38 ms to scan 0 urls, producing 0 keys and 0 values
+[21:53:53] [Render thread/INFO]: Reflections took 469 ms to scan 1 urls, producing 1 keys and 2 values
+[21:53:53] [Render thread/INFO]: Reflections took 32 ms to scan 1 urls, producing 1 keys and 2 values
+[21:53:53] [Render thread/INFO]: Reflections took 12 ms to scan 1 urls, producing 1 keys and 3 values
+[21:53:53] [Render thread/INFO]: Reflections took 9 ms to scan 1 urls, producing 1 keys and 3 values
+[21:53:54] [Render thread/INFO]: [bclib] Added Config betterend.entities to auto sync (file hash)
+[21:53:54] [Render thread/INFO]: [bclib] Added Config betterend.blocks to auto sync (file hash)
+[21:53:54] [Render thread/INFO]: [bclib] Added Config betterend.items to auto sync (file hash)
+[21:53:54] [Render thread/INFO]: [bclib] Added Config betterend.biomes to auto sync (file hash)
+[21:53:54] [Render thread/INFO]: [bclib] Added Config betterend.recipes to auto sync (file hash)
+[21:53:54] [Render thread/INFO]: [bclib] Added Config betterend.enchantments to auto sync (file hash)
+[21:53:58] [Render thread/INFO]: Reflections took 12 ms to scan 1 urls, producing 1 keys and 2 values
+[21:53:58] [Render thread/INFO]: Reflections took 9 ms to scan 1 urls, producing 1 keys and 2 values
+[21:53:58] [Render thread/INFO]: Reflections took 6 ms to scan 1 urls, producing 1 keys and 1 values
+[21:53:58] [Render thread/INFO]: Reflections took 9 ms to scan 1 urls, producing 1 keys and 1 values
+[21:53:58] [Render thread/INFO]: Reflections took 31 ms to scan 1 urls, producing 1 keys and 3 values
+[21:53:58] [Render thread/INFO]: Reflections took 4 ms to scan 1 urls, producing 1 keys and 3 values
+[21:53:59] [Render thread/INFO]: Reflections took 15 ms to scan 1 urls, producing 1 keys and 2 values
+[21:53:59] [Render thread/INFO]: Reflections took 5 ms to scan 1 urls, producing 1 keys and 2 values
+[21:53:59] [Render thread/INFO]: [betternether] =^..^=    BetterNether for 1.19    =^..^=
+[21:54:00] [Render thread/INFO]: Reflections took 7 ms to scan 1 urls, producing 1 keys and 1 values
+[21:54:00] [Render thread/INFO]: Reflections took 14 ms to scan 1 urls, producing 1 keys and 1 values
+[21:54:00] [Render thread/INFO]: Reflections took 4 ms to scan 1 urls, producing 1 keys and 2 values
+[21:54:00] [Render thread/INFO]: Reflections took 29 ms to scan 1 urls, producing 1 keys and 2 values
+[21:54:01] [Render thread/INFO]: Reflections took 8 ms to scan 1 urls, producing 1 keys and 1 values
+[21:54:01] [Render thread/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 1 values
+[21:54:01] [Render thread/INFO]: Hello Fabric world!
+[21:54:03] [Render thread/INFO]: Fixing MC-151457. Crafting remainder for minecraft:pufferfish_bucket is now minecraft:bucket.
+[21:54:03] [Render thread/INFO]: Fixing MC-151457. Crafting remainder for minecraft:salmon_bucket is now minecraft:bucket.
+[21:54:03] [Render thread/INFO]: Fixing MC-151457. Crafting remainder for minecraft:cod_bucket is now minecraft:bucket.
+[21:54:03] [Render thread/INFO]: Fixing MC-151457. Crafting remainder for minecraft:tropical_fish_bucket is now minecraft:bucket.
+[21:54:03] [Render thread/INFO]: Fixing MC-151457. Crafting remainder for minecraft:axolotl_bucket is now minecraft:bucket.
+[21:54:03] [Render thread/INFO]: Fixing MC-151457. Crafting remainder for minecraft:powder_snow_bucket is now minecraft:bucket.
+[21:54:03] [Render thread/INFO]: Fixing MC-151457. Crafting remainder for minecraft:tadpole_bucket is now minecraft:bucket.
+[21:54:03] [Render thread/INFO]: Loading Collective version 7.64.
+[21:54:04] [Render thread/INFO]: Enabled 76 bug fixes: [MC-577, MC-2025, MC-4490, MC-7569, MC-12829, MC-14923, MC-22882, MC-26757, MC-30391, MC-31819, MC-46766, MC-55347, MC-69216, MC-72151, MC-79545, MC-80859, MC-84873, MC-88371, MC-89146, MC-90084, MC-90683, MC-93018, MC-93384, MC-100991, MC-108948, MC-111516, MC-112730, MC-116379, MC-119417, MC-119754, MC-121706, MC-121772, MC-121903, MC-122477, MC-122627, MC-123739, MC-124117, MC-127970, MC-129909, MC-132878, MC-135971, MC-135973, MC-140646, MC-143474, MC-145748, MC-147605, MC-151412, MC-155509, MC-159163, MC-160095, MC-162253, MC-165381, MC-165595, MC-176559, MC-179072, MC-183776, MC-183990, MC-193343, MC-197260, MC-199467, MC-200418, MC-206922, MC-214147, MC-215530, MC-215531, MC-217716, MC-223153, MC-224729, MC-227169, MC-228976, MC-231097, MC-231743, MC-232869, MC-233042, MC-237493, MC-249059]
+[21:54:04] [Render thread/INFO]: Successfully Debugify'd your game!
+[21:54:05] [Render thread/INFO]: bee
+[21:54:07] [Render thread/INFO]: C:\Users\hyron\AppData\Roaming\ElyPrismLauncher\instances\1.19.2\minecraft\config
+[21:54:07] [Render thread/INFO]: Registering S2C receiver with id ftblibrary:edit_nbt
+[21:54:07] [Render thread/INFO]: Registering C2S receiver with id ftblibrary:edit_nbt_response
+[21:54:07] [Render thread/INFO]: Registering S2C receiver with id ftblibrary:sync_known_server_registries
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:sync_quests
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:sync_team_data
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:update_task_progress
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:submit_task
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:claim_reward
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:claim_reward_response
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:sync_editing_mode
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:get_emergency_items
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:create_other_team_data
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:claim_all_rewards
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:claim_choice_reward
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:display_completion_toast
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:display_reward_toast
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:display_item_reward_toast
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:toggle_pinned
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:toggle_pinned_response
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:toggle_chapter_pinned
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:toggle_chapter_pinned_response
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:toggle_editing_mode
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:force_save
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:update_team_data
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:set_custom_image
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:object_started
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:object_completed
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:object_started_reset
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:object_completed_reset
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:sync_lock
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:reset_reward
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:team_data_changed
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:task_screen_config_req
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:task_screen_config_resp
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:change_progress
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:create_object
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:create_object_response
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:create_task_at
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:delete_object
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:delete_object_response
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:edit_object
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:edit_object_response
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:move_chapter
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:move_chapter_response
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:move_quest
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:move_quest_response
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:change_chapter_group
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:change_chapter_group_response
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:move_chapter_group
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:move_chapter_group_response
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:sync_reward_blocking
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:copy_quest
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:copy_chapter_image
+[21:54:08] [Render thread/INFO]: Registering C2S receiver with id ftbquests:sync_structures_request
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:sync_structures_response
+[21:54:08] [Render thread/INFO]: Registering S2C receiver with id ftbquests:open_quest_book
+[21:54:09] [Render thread/INFO]: Mod [FTB XMod Compat] not detected. Install it if you want FTB Quests integration with KubeJS, JEI/REI and/or Game Stages
+[21:54:09] [Render thread/INFO]: Registering S2C receiver with id ftbteams:sync_teams
+[21:54:09] [Render thread/INFO]: Registering S2C receiver with id ftbteams:sync_message_history
+[21:54:09] [Render thread/INFO]: Registering C2S receiver with id ftbteams:open_gui
+[21:54:09] [Render thread/INFO]: Registering S2C receiver with id ftbteams:open_my_team_gui
+[21:54:09] [Render thread/INFO]: Registering C2S receiver with id ftbteams:update_settings
+[21:54:09] [Render thread/INFO]: Registering S2C receiver with id ftbteams:update_settings_response
+[21:54:09] [Render thread/INFO]: Registering C2S receiver with id ftbteams:send_message
+[21:54:09] [Render thread/INFO]: Registering S2C receiver with id ftbteams:send_message_response
+[21:54:09] [Render thread/INFO]: Registering S2C receiver with id ftbteams:update_presence
+[21:54:09] [Render thread/INFO]: Registering C2S receiver with id ftbteams:create_party
+[21:54:09] [Render thread/INFO]: Registering C2S receiver with id ftbteams:player_gui_operation
+[21:54:09] [Render thread/INFO]: Is initializing.
+[21:54:09] [Render thread/INFO]: Has successfully been initialized.
+[21:54:09] [Render thread/INFO]: Registering C2S receiver with id hex_circus:networking_channel/a6d1a698cdb9373db8acfd55be29151f
+[21:54:09] [Render thread/INFO]: Registering S2C receiver with id hex_circus:networking_channel/a6d1a698cdb9373db8acfd55be29151f
+[21:54:09] [Render thread/INFO]: Registering C2S receiver with id hex_circus:networking_channel/b415e5927ea731ebba43a03ed0555011
+[21:54:09] [Render thread/INFO]: Registering S2C receiver with id hex_circus:networking_channel/b415e5927ea731ebba43a03ed0555011
+[21:54:09] [Render thread/INFO]: Hello Fabric World!
+[21:54:10] [Render thread/INFO]: registering hexal features
+[21:54:10] [Render thread/INFO]: registering hexal configured features
+[21:54:11] [Render thread/INFO]: Hex Conjuring says hello!
+[21:54:11] [Render thread/INFO]: C:\Users\hyron\AppData\Roaming\ElyPrismLauncher\instances\1.19.2\minecraft\config
+[21:54:11] [Render thread/INFO]: Registering C2S receiver with id hexgloop:clear_grid
+[21:54:11] [Render thread/INFO]: Registering C2S receiver with id hexgloop:open_casting_grid
+[21:54:11] [Render thread/INFO]: Registering C2S receiver with id hexgloop:ctos_update_orchard
+[21:54:11] [Render thread/INFO]: Registering C2S receiver with id hexgloop:change_wall_scroll
+[21:54:11] [Render thread/INFO]: Registering C2S receiver with id hexgloop:c2s_frog_casting
+[21:54:12] [Render thread/INFO]: Hex Keys says hello!
+[21:54:12] [Render thread/INFO]: C:\Users\hyron\AppData\Roaming\ElyPrismLauncher\instances\1.19.2\minecraft\config
+[21:54:12] [Render thread/INFO]: Hexlink started!
+[21:54:12] [Render thread/INFO]: Hex Research 1.0.1 Initializing
+[21:54:12] [Render thread/INFO]: HexStuff says hello!
+[21:54:12] [Render thread/INFO]: Registering C2S receiver with id hexstuff:networking_channel/088e6ea0b9e237eba8a6f61a41b2487f
+[21:54:12] [Render thread/INFO]: Registering S2C receiver with id hexstuff:networking_channel/088e6ea0b9e237eba8a6f61a41b2487f
+[21:54:12] [Render thread/INFO]: C:\Users\hyron\AppData\Roaming\ElyPrismLauncher\instances\1.19.2\minecraft\config
+[21:54:12] [Render thread/INFO]: finished loading hextweaks hexes
+[21:54:12] [Render thread/INFO]: HexTweaks Loaded on fabric
+[21:54:12] [Render thread/INFO]: hexxy attributes here
+[21:54:13] [Render thread/INFO]: Registering C2S receiver with id itemfilters:main/14e7fa1454283aec8ae811ef844ada28
+[21:54:13] [Render thread/INFO]: Registering S2C receiver with id itemfilters:main/14e7fa1454283aec8ae811ef844ada28
+[21:54:13] [Render thread/INFO]: Registering C2S receiver with id itemfilters:main/8f6a899247753217b9d86ab427a2b279
+[21:54:13] [Render thread/INFO]: Registering S2C receiver with id itemfilters:main/8f6a899247753217b9d86ab427a2b279
+[21:54:13] [Render thread/INFO]: Initializing ServerSide Packet Registries
+[21:54:13] [Render thread/INFO]: [JUST ZOOM] Starting version 2.1.0 on Fabric..
+[21:54:13] [Render thread/INFO]: [KONKRETE] Successfully initialized!
+[21:54:13] [Render thread/INFO]: [KONKRETE] Server-side libs ready to use!
+[21:54:13] [Render thread/INFO]: [STDOUT]: this is the LOVELY lanishextendedstaves coming to you UH-LIVE from the soon-to-be-former Registration Event! How are y'all doin' tonight?
+[21:54:13] [Render thread/INFO]: [STDOUT]: Oh my stars! If it isn't Hex Gloop! We finally meet!
+[21:54:13] [Render thread/INFO]: C:\Users\hyron\AppData\Roaming\ElyPrismLauncher\instances\1.19.2\minecraft\config
+[21:54:13] [Render thread/INFO]: Initializing MagicVibeDecorationsMod
+[21:54:14] [Render thread/INFO]: Registering C2S receiver with id magistuarmory:packet_long_reach_attack
+[21:54:14] [Render thread/INFO]: Registering C2S receiver with id magistuarmory:packet_lance_collision
+[21:54:14] [Render thread/INFO]: Registering S2C receiver with id magistuarmory:packet_bc_or_ef_installed
+[21:54:17] [Render thread/INFO]: [STDOUT]: Hello from Epic Knights Addon init!
+[21:54:20] [Render thread/INFO]: why do they call it oven when you of in the cold food of out hot eat the food
+[21:54:20] [Render thread/INFO]: Registering server-side hoverlift processor.
+[21:54:21] [Render thread/INFO]: it seems to react to redstone
+[21:54:25] [Render thread/INFO]: Hello PAUCAL! This is FABRIC!
+[21:54:28] [Render thread/INFO]: [STDOUT]: C:\Users\hyron\AppData\Roaming\ElyPrismLauncher\instances\1.19.2\minecraft\config
+[21:54:28] [PAUCAL Contributors Loading Thread/INFO]: Successfully loaded 41 contributors
+[21:54:28] [Render thread/INFO]: [STDOUT]: Hello from Epic Knights Addon init!
+[21:54:29] [Render thread/INFO]: Loading Towns and Towers!
+[21:54:30] [Render thread/INFO]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[21:54:30] [Render thread/INFO]: Registered region minecraft:nether to index 0 for type NETHER
+[21:54:30] [Render thread/INFO]: Registered region regions_unexplored:primary to index 1 for type OVERWORLD
+[21:54:30] [Render thread/INFO]: Registered region regions_unexplored:secondary to index 2 for type OVERWORLD
+[21:54:30] [Render thread/INFO]: Registered region regions_unexplored:nether_common to index 1 for type NETHER
+[21:54:30] [Render thread/INFO]: Hello Fabric world!
+[21:54:30] [Render thread/INFO]: Reflections took 7 ms to scan 1 urls, producing 1 keys and 4 values
+[21:54:30] [Render thread/INFO]: Reflections took 5 ms to scan 1 urls, producing 1 keys and 4 values
+[21:54:30] [Render thread/INFO]: Reflections took 7 ms to scan 1 urls, producing 1 keys and 2 values
+[21:54:30] [Render thread/INFO]: Reflections took 2 ms to scan 1 urls, producing 1 keys and 2 values
+[21:54:30] [Render thread/INFO]: Reflections took 3 ms to scan 1 urls, producing 1 keys and 2 values
+[21:54:30] [Render thread/INFO]: Reflections took 10 ms to scan 1 urls, producing 1 keys and 2 values
+[21:54:33] [Render thread/WARN]: Static binding violation: PRIVATE @Overwrite method method_23182 in sodium.mixins.json:features.item.MixinItemRenderer from mod sodium cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
+[21:54:33] [Render thread/INFO]: Registering S2C receiver with id architectury:spawn_entity_packet
+[21:54:33] [Thread-4/INFO]: [bclib] Received Version Info for minecraft=1.19.2, loader=fabric
+[21:54:33] [Thread-4/INFO]: [bclib]  - bclib:2.1.7
+[21:54:33] [Thread-4/INFO]: [bclib]  - betterend:2.1.6
+[21:54:33] [Thread-4/INFO]: [bclib]  - betternether:7.1.4
+[21:54:34] [Render thread/INFO]: [BetterF3] Loading...
+[21:54:34] [Render thread/INFO]: [BetterF3] All done!
+[21:54:35] [Render thread/INFO]: Loading Description Cache
+[21:54:36] [Render thread/INFO]: Registering ephemera renderers.
+[21:54:37] [Render thread/INFO]: [Indigo] Different rendering plugin detected; not applying Indigo.
+[21:54:37] [Render thread/INFO]: Loading FirstPerson Mod
+[21:54:38] [Render thread/INFO]: Registering S2C receiver with id hexgloop:close_hex_book
+[21:54:38] [Render thread/INFO]: Registering S2C receiver with id hexgloop:prompt_replace_scroll
+[21:54:38] [Render thread/INFO]: Registering S2C receiver with id hexresearch:server_config
+[21:54:38] [Render thread/INFO]: Registering S2C receiver with id hexresearch:scroll_sync
+[21:54:38] [Render thread/INFO]: Registering S2C receiver with id hexresearch:mind_impression
+[21:54:39] [Render thread/INFO]: [LambDynLights] Initializing LambDynamicLights...
+[21:54:41] [Render thread/INFO]: [LambDynLights] Configuration loaded.
+[21:54:41] [Render thread/WARN]: Using Cloth Config GUI
+[21:54:41] [Worker-Main-1/INFO]: Checking mod updates...
+[21:54:42] [Render thread/INFO]: Applied cutout layer to 10 blocks
+[21:54:42] [Render thread/INFO]: Applied translucent layer to 3 blocks
+[21:54:42] [Render thread/INFO]: not Registering client-side hoverlift processor.
+[21:54:43] [Render thread/INFO]: Reloading reverb parameters
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bird.death not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bear.ambient_baby not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.megalake_grove not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:item.bucket.fill_snail not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.music.forest not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bear.death not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.snake.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bear.sleep not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.zebra.jump not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.music.caves not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.glowing_grasslands not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.entity.shadow_walker not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.deer.ambient_baby not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bird.ambient_canary not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.music.water not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bird.fly not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.rhino.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.snail.forward not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.rhino.ambient_baby not found
+[21:54:44] [Render thread/WARN]: Sound event betternether:betternether.ambient.nether_jungle not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.tortoise.egg_hatch not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.lion.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bear.spit not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.alligator.egg_break not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.snake.hiss not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.amber_land not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.record.grasping_at_stars not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.duck.death not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.duck.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.zebra.angry not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.alligator.egg_hatch not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.lion.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.dust_wastelands not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bear.eat not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bird.ambient_robin not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.boar.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.hippo.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bird.ambient_cardinal not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.rhino.scrape not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.umbra_valley not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.entity.dragonfly not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.alligator.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.alligator.death not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.tortoise.egg_break not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.music.dark not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.catfish.flop not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.duck.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bear.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.lion.roar not found
+[21:54:44] [Render thread/WARN]: Sound event betternether:betternether.mob.skull_flight not found
+[21:54:44] [Render thread/WARN]: Sound event betternether:betternether.mob.naga_idle not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.alligator.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.zebra.breathe not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.giraffe.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.caves not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.record.eo_dracona not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.snake.rattle not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.entity.shadow_walker_damage not found
+[21:54:44] [Render thread/WARN]: Sound event betternether:betternether.mob.jellyfish not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.foggy_mushroomland not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.megalake not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.elephant.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.deer.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:item.bucket.empty_snail not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bird.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.rubber_ducky.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.music.openspace not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.firefly.hide not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.rubber_ducky.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event betternether:betternether.ambient.swampland not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bear.sniff not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.sulphur_springs not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.zebra.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.zebra.death not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bird.ambient_bluejay not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bear.hurt_baby not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.rubber_ducky.death not found
+[21:54:44] [Render thread/WARN]: Sound event betternether:betternether.ambient.mushroom_forest not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.alligator.egg_crack not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.duck.step not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.zebra.eat not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.boar.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.snail.crush not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.vulture.death not found
+[21:54:44] [Render thread/WARN]: Sound event betternether:betternether.mob.firefly.fly not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.firefly.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.hippo.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.elephant.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bear.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.firefly.death not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.record.strange_and_alien not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bass.flop not found
+[21:54:44] [Render thread/WARN]: Sound event betternether:betternether.mob.naga_attack not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.deer.hurt_baby not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.umbrella_jungle not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.tortoise.egg_crack not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.blossoming_spires not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.boar.death not found
+[21:54:44] [Render thread/WARN]: Sound event betternether:betternether.ambient.gravel_desert not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.entity.shadow_walker_death not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.snail.back not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.deer.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.record.endseeker not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.dragonfly.loop not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.vulture.hurt not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.alligator.ambient_baby not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.vulture.ambient not found
+[21:54:44] [Render thread/WARN]: Sound event betterend:betterend.ambient.chorus_forest not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.bird.eat not found
+[21:54:44] [Render thread/WARN]: Sound event naturalist:entity.zebra.ambient not found
+[21:54:44] [ForkJoinPool.commonPool-worker-1/WARN]: [Iris Update Check] Cached update file detected, using that!
+[21:54:45] [Render thread/INFO]: Backend library: LWJGL version 3.3.1 SNAPSHOT
+[21:54:50] [Render thread/INFO]: Initializing ImmediatelyFast 1.4.0+1.19.2 on NVIDIA GeForce RTX 2080 SUPER/PCIe/SSE2 (NVIDIA Corporation) with OpenGL 3.2.0 NVIDIA 591.59
+[21:54:50] [Render thread/INFO]: Found Iris/Oculus 1.6.11. Enabling compatibility.
+[21:54:51] [Render thread/INFO]: Debug functionality is disabled.
+[21:54:51] [Render thread/INFO]: ARB_direct_state_access detected, enabling DSA.
+[21:54:52] [Render thread/WARN]: Invalid pack option: AMBIENT_DR
+[21:54:52] [Render thread/WARN]: Invalid pack option: AMBIENT_DR
+[21:54:52] [Render thread/WARN]: Invalid pack option: AMBIENT_DR
+[21:54:52] [Render thread/WARN]: Invalid pack option: AMBIENT_DR
+[21:54:52] [Render thread/WARN]: Tried to get boolean value for unknown option: TAA && !RETRO_FILTER, defaulting to true!
+[21:54:52] [Render thread/WARN]: Tried to get boolean value for unknown option: 1 && !RETRO_FILTER, defaulting to true!
+[21:54:52] [Render thread/WARN]: Tried to get boolean value for unknown option: TAA && !RETRO_FILTER, defaulting to true!
+[21:54:52] [Render thread/WARN]: Tried to get boolean value for unknown option: 1 && !RETRO_FILTER, defaulting to true!
+[21:54:52] [Render thread/WARN]: Tried to get boolean value for unknown option: 1 && !RETRO_FILTER, defaulting to true!
+[21:54:52] [Render thread/WARN]: Tried to get boolean value for unknown option: TAA && !RETRO_FILTER, defaulting to true!
+[21:54:52] [Render thread/INFO]: Profile: PLOW (+0 options changed by user)
+[21:54:55] [Render thread/INFO]: null:821:8: error: Missing ) in expression. Got (
+[21:54:55] [Render thread/INFO]: null:821:9: warning: Unexpected nonwhite token
+[21:54:55] [Render thread/INFO]: null:821:14: warning: Unexpected nonwhite token
+[21:54:55] [Render thread/INFO]: null:821:16: warning: Unexpected nonwhite token
+[21:54:55] [Render thread/INFO]: null:821:38: warning: Unexpected nonwhite token
+[21:54:56] [Worker-Main-1/INFO]: Update available for 'ingotcraft@1.19.2-2.4.10-fabric', (-> 1.19.2-2.4.11-fabric)
+[21:54:56] [Worker-Main-1/INFO]: Update available for 'explorify@1.6.2', (-> 1.6.3)
+[21:54:56] [Worker-Main-1/INFO]: Update available for 'hexal@0.2.19', (-> 0.2.20)
+[21:54:56] [Worker-Main-1/INFO]: Update available for 'notenoughanimations@1.9.3', (-> 1.11.1)
+[21:54:56] [Worker-Main-1/INFO]: Update available for 'fabric-language-kotlin@1.13.2+kotlin.2.1.20', (-> 1.13.8+kotlin.2.3.0)
+[21:54:56] [Worker-Main-1/INFO]: Update available for 'firstperson@2.4.9', (-> 2.6.1)
+[21:54:56] [Worker-Main-1/INFO]: Update available for 'hexlink@2.3.3', (-> 2.3.4)
+[21:54:56] [Render thread/INFO]: null:876:8: error: Missing ) in expression. Got (
+[21:54:56] [Render thread/INFO]: null:876:9: warning: Unexpected nonwhite token
+[21:54:56] [Render thread/INFO]: null:876:14: warning: Unexpected nonwhite token
+[21:54:56] [Render thread/INFO]: null:876:16: warning: Unexpected nonwhite token
+[21:54:56] [Render thread/INFO]: null:876:38: warning: Unexpected nonwhite token
+[21:54:56] [Render thread/INFO]: null:1148:8: error: Missing ) in expression. Got (
+[21:54:56] [Render thread/INFO]: null:1148:9: warning: Unexpected nonwhite token
+[21:54:56] [Render thread/INFO]: null:1148:14: warning: Unexpected nonwhite token
+[21:54:56] [Render thread/INFO]: null:1148:16: warning: Unexpected nonwhite token
+[21:54:56] [Render thread/INFO]: null:1148:38: warning: Unexpected nonwhite token
+[21:54:57] [Render thread/INFO]: Using shaderpack: Pastel-Shaders-Universal-v1.200.zip
+[21:54:59] [Render thread/INFO]: Hardware information:
+[21:54:59] [Render thread/INFO]: CPU: 8x Intel(R) Core(TM) i7-4870HQ CPU @ 2.50GHz
+[21:54:59] [Render thread/INFO]: GPU: NVIDIA GeForce RTX 2080 SUPER/PCIe/SSE2 (Supports OpenGL 3.2.0 NVIDIA 591.59)
+[21:54:59] [Render thread/INFO]: OS: Windows 10 (10.0)
+[21:55:00] [Render thread/INFO]: Invalidating pack caches
+[21:55:00] [Render thread/INFO]: Reloading ResourceManager: Default, Fabric Mods (Ambient Sounds (Fabric), AntiGhost, AppleSkin, BCLib, Better Combat, YUNG's Better Desert Temples, YUNG's Better Dungeons, Better End, BetterF3, YUNG's Better Nether Fortresses, YUNG's Better Jungle Temples, YUNG's Better Mineshafts, Better Nether, YUNG's Better Ocean Monuments, YUNG's Better Strongholds, YUNG's Better Witch Huts, block expansion, Blockus, Blur (Fabric), Bookshelf, CaffeineConfig, Cardinal Components API, Cardinal Components API (base), Cardinal Components API (blocks), Cardinal Components API (chunks), Cardinal Components API (entities), Cardinal Components API (items), Cardinal Components API (world saves), Cardinal Components API (scoreboard), Cardinal Components API (worlds), Cloth Config v8, Clumps, Continuity, CreativeCore (Fabric), Creeper Overhaul, True Darkness, Debugify, Dynamic FPS, EMI, Enderman Overhaul, Ephemera, Exordium, Fabric API, Fabric API Base, Fabric API Lookup API (v1), Fabric Biome API (v1), Fabric Block API (v1), Fabric BlockRenderLayer Registration (v1), Fabric Client Tags, Fabric Command API (v1), Fabric Command API (v2), Fabric Commands (v0), Fabric Containers (v0), Fabric Content Registries (v0), Fabric Convention Tags, Fabric Crash Report Info (v1), Fabric Data Generation API (v1), Fabric Dimensions API (v1), Fabric Entity Events (v1), Fabric Events Interaction (v0), Fabric Events Lifecycle (v0), Fabric Game Rule API (v1), Fabric Item API (v1), Fabric Item Groups (v0), Fabric Key Binding API (v1), Fabric Key Bindings (v0), Fabric Language Kotlin, Fabric Lifecycle Events (v1), Fabric Loot API (v2), Fabric Loot Tables (v1), Fabric Message API (v1), Fabric Mining Level API (v1), Fabric Models (v0), Fabric Networking API (v1), Fabric Networking (v0), Fabric Object Builder API (v1), Fabric Particles (v1), Fabric Recipe API (v1), Fabric Registry Sync (v0), Fabric Renderer API (v1), Fabric Renderer - Indigo, Fabric Renderer Registries (v1), Fabric Rendering Data Attachment (v1), Fabric Rendering Fluids (v1), Fabric Rendering (v0), Fabric Rendering (v1), Fabric Resource Conditions API (v1), Fabric Resource Loader (v0), Fabric Screen API (v1), Fabric Screen Handler API (v1), Fabric Sound API (v1), Fabric Textures (v0), Fabric Transfer API (v1), Fabric Transitive Access Wideners (v1), Fabric Loader, Falling Leaves, FirstPerson, Forge Config API Port, FPS Reducer, FTB Library, FTB Quests, FTB Teams, Fabric Waystones, Geckolib, GPU Tape, HexCircus, Hexal, Hex Casting, Hex Conjuring, HexGloop, Hex Keys, Hexlink, Hex Research, HexStuff, HexTweaks, Hexxy Attributes, ImmediatelyFast, IngotCraft, Iris, Item Filters, Jade, Journeymap, Just Zoom, Kanos Config, Konkrete, LambDynamicLights, Hextended Staves, LazyDFU, Lithium, Loot integration Mod, Lootr, Magic Vibe Decorations, Epic Knights Mod, Epic Knights: Addon, MidnightLib, Mimic, ModernFix, Mod Menu, Moog's Voyager Structures, Naturalist, NotEnoughAnimations, Oneironaut, o?o, Packed Up, Patchouli, PAUCAL, Pehkui, Pride Lib, Reach Entity Attributes, Reese's Sodium Options, Regions Unexplored, Satin, Seafoam's Dyeable Blocks, Serialization Hooks, Simply Swords, Epic Knights: Slavic Armory, Small Ships, Smooth Swapping, Sodium, Sodium Extra, Sound Physics Remastered, SpruceUI, Starlight, SuperMartijn642's Core Lib, Towns and Towers, Energy, TerraBlender, Terraform Wood API (v1), Trinkets, Why Not Be One Item, YetAnotherConfigLib, You're in Grave Danger, YUNG's Extras)
+[21:55:01] [Render thread/INFO]: [KONKRETE] Client-side libs ready to use!
+[21:55:01] [Render thread/INFO]: Hello from hexkeys client mixin!
+[21:55:01] [Render thread/INFO]: [STDOUT]: Hello from lanishextendedstaves common mixin!
+[21:55:01] [Render thread/INFO]: Creating pipeline for dimension NamespacedId{namespace='minecraft', name='overworld'}
+[21:55:01] [Render thread/INFO]: null:821:8: error: Missing ) in expression. Got (
+[21:55:01] [Render thread/INFO]: null:821:9: warning: Unexpected nonwhite token
+[21:55:01] [Render thread/INFO]: null:821:14: warning: Unexpected nonwhite token
+[21:55:01] [Render thread/INFO]: null:821:16: warning: Unexpected nonwhite token
+[21:55:01] [Render thread/INFO]: null:821:38: warning: Unexpected nonwhite token
+[21:55:02] [Render thread/INFO]: null:876:8: error: Missing ) in expression. Got (
+[21:55:02] [Render thread/INFO]: null:876:9: warning: Unexpected nonwhite token
+[21:55:02] [Render thread/INFO]: null:876:14: warning: Unexpected nonwhite token
+[21:55:02] [Render thread/INFO]: null:876:16: warning: Unexpected nonwhite token
+[21:55:02] [Render thread/INFO]: null:876:38: warning: Unexpected nonwhite token
+[21:55:02] [Render thread/INFO]: null:1148:8: error: Missing ) in expression. Got (
+[21:55:02] [Render thread/INFO]: null:1148:9: warning: Unexpected nonwhite token
+[21:55:02] [Render thread/INFO]: null:1148:14: warning: Unexpected nonwhite token
+[21:55:02] [Render thread/INFO]: null:1148:16: warning: Unexpected nonwhite token
+[21:55:02] [Render thread/INFO]: null:1148:38: warning: Unexpected nonwhite token
+[21:55:05] [Render thread/INFO]: Starting custom uniform resolving
+[21:55:06] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.NullPointerException
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 0
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.ArrayList$SubList.get(ArrayList.java:1149)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:306)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:282)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.createFunction(MathBuilder.java:439)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:266)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:308)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:283)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseSymbolsMolang(MolangParser.java:228)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseOneLine(MolangParser.java:216)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseExpression(MolangParser.java:174)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseJson(MolangParser.java:154)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.parseExpression(JsonKeyFrameUtils.java:179)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.convertJson(JsonKeyFrameUtils.java:57)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.convertJsonToRotationKeyFrames(JsonKeyFrameUtils.java:173)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonAnimationUtils.deserializeJsonToAnimation(JsonAnimationUtils.java:278)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.file.AnimationFileLoader.loadAllAnimations(AnimationFileLoader.java:32)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.resource.GeckoLibCache.lambda$reload$0(GeckoLibCache.java:73)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.resource.GeckoLibCache.lambda$loadResources$5(GeckoLibCache.java:91)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 0
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.ArrayList$SubList.get(ArrayList.java:1149)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:306)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:282)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.createFunction(MathBuilder.java:439)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:266)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:308)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:283)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseSymbolsMolang(MolangParser.java:228)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseOneLine(MolangParser.java:216)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseExpression(MolangParser.java:174)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseJson(MolangParser.java:154)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.parseExpression(JsonKeyFrameUtils.java:179)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.convertJson(JsonKeyFrameUtils.java:57)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.convertJsonToRotationKeyFrames(JsonKeyFrameUtils.java:173)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonAnimationUtils.deserializeJsonToAnimation(JsonAnimationUtils.java:278)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.file.AnimationFileLoader.loadAllAnimations(AnimationFileLoader.java:32)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.resource.GeckoLibCache.lambda$reload$0(GeckoLibCache.java:73)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.resource.GeckoLibCache.lambda$loadResources$5(GeckoLibCache.java:91)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622)
+[21:55:09] [Worker-ResourceReload-6/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
+[21:55:10] [Worker-ResourceReload-6/ERROR]: Using missing texture, unable to load ephemera:mob_effect/brainrot
+[21:55:10] [Worker-ResourceReload-6/ERROR]: Using missing texture, unable to load ephemera:mob_effect/brainrot_cure
+[21:55:10] [Worker-ResourceReload-6/ERROR]: Using missing texture, unable to load ephemera:mob_effect/missing
+[21:55:10] [Worker-ResourceReload-6/ERROR]: Using missing texture, unable to load ephemera:mob_effect/brainrot_prevention
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 8 in file 'minecraft:optifine/ctm/_overlays/06_end_moss/end_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 9 in file 'minecraft:optifine/ctm/_overlays/06_end_moss/end_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 10 in file 'minecraft:optifine/ctm/_overlays/06_end_moss/end_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 4 in file 'minecraft:optifine/ctm/_overlays/01_end_mycelium/end_mycelium.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 5 in file 'minecraft:optifine/ctm/_overlays/01_end_mycelium/end_mycelium.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 6 in file 'minecraft:optifine/ctm/_overlays/01_end_mycelium/end_mycelium.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 5 in file 'minecraft:optifine/ctm/_overlays/03_pink_moss/pink_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 6 in file 'minecraft:optifine/ctm/_overlays/03_pink_moss/pink_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 7 in file 'minecraft:optifine/ctm/_overlays/03_pink_moss/pink_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 4 in file 'minecraft:optifine/ctm/_overlays/08_amber_moss/amber_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 9 in file 'minecraft:optifine/ctm/_overlays/08_amber_moss/amber_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 10 in file 'minecraft:optifine/ctm/_overlays/08_amber_moss/amber_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 3 in file 'minecraft:optifine/ctm/_overlays/05_chorus_nylium/chorus_nylium.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 8 in file 'minecraft:optifine/ctm/_overlays/05_chorus_nylium/chorus_nylium.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 9 in file 'minecraft:optifine/ctm/_overlays/05_chorus_nylium/chorus_nylium.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 6 in file 'minecraft:optifine/ctm/_overlays/04_crystal_moss/crystal_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 7 in file 'minecraft:optifine/ctm/_overlays/04_crystal_moss/crystal_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 8 in file 'minecraft:optifine/ctm/_overlays/04_crystal_moss/crystal_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 4 in file 'minecraft:optifine/ctm/_overlays/02_shadow_grass/shadow_grass.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 5 in file 'minecraft:optifine/ctm/_overlays/02_shadow_grass/shadow_grass.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 6 in file 'minecraft:optifine/ctm/_overlays/02_shadow_grass/shadow_grass.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 2 in file 'minecraft:optifine/ctm/_overlays/00_cave_moss/cave_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 3 in file 'minecraft:optifine/ctm/_overlays/00_cave_moss/cave_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 4 in file 'minecraft:optifine/ctm/_overlays/00_cave_moss/cave_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 10 in file 'minecraft:optifine/ctm/_overlays/07_jungle_moss/jungle_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 11 in file 'minecraft:optifine/ctm/_overlays/07_jungle_moss/jungle_moss.properties' in pack 'Fabric Mods'
+[21:55:11] [Worker-ResourceReload-3/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 12 in file 'minecraft:optifine/ctm/_overlays/07_jungle_moss/jungle_moss.properties' in pack 'Fabric Mods'
+[21:55:15] [Render thread/WARN]: [Patcher] gl_FragColor is not supported yet, please use gl_FragData! Assuming that the shaderpack author intended to use gl_FragData[0]...
+[21:55:26] [Render thread/INFO]: Dynamic FPS 3.11.3 active on Fabric!
+[21:55:26] [Render thread/INFO]: Cached client object. Player:null
+[21:55:27] [Render thread/INFO]: Loaded config for: lootintegrations.json
+[21:55:27] [Render thread/INFO]: Start loading plugin from Jade
+[21:55:27] [Render thread/INFO]: Start loading plugin from Jade
+[21:55:27] [Render thread/INFO]: Start loading plugin from Jade
+[21:55:28] [Render thread/INFO]: Initializing ClientSide Packet Registries
+[21:55:28] [Render thread/INFO]: Found @IClientPlugin: wraith.fwaystones.integration.journeymap.JourneymapPlugin
+[21:55:30] [Render thread/INFO]: JourneyMap log initialized.
+[21:55:30] [Render thread/INFO]: initialize ENTER
+[21:55:30] [Render thread/INFO]: [ClientAPI] built with JourneyMap API 1.9-SNAPSHOT
+[21:55:30] [Render thread/INFO]: Initializing plugins with Client API: journeymap.client.api.impl.ClientAPI
+[21:55:30] [Render thread/INFO]: Initialized IClientPlugin: wraith.fwaystones.integration.journeymap.JourneymapPlugin
+[21:55:31] [Render thread/WARN]: core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
+[21:55:31] [Render thread/WARN]: core (Initialized) Bad configField entry during updateFrom(): splashViewed=null
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=top,shape=inner_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=bottom,shape=outer_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=top,shape=inner_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=top,shape=inner_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=bottom,shape=outer_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=top,shape=inner_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=top,shape=inner_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=bottom,shape=inner_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=top,shape=inner_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=top,shape=inner_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=bottom,shape=inner_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=bottom,shape=inner_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=bottom,shape=outer_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=top,shape=outer_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=bottom,shape=straight': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=bottom,shape=inner_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=bottom,shape=inner_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=top,shape=outer_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=bottom,shape=straight': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=top,shape=outer_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=top,shape=inner_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=top,shape=outer_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=top,shape=outer_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=top,shape=outer_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=bottom,shape=inner_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=bottom,shape=inner_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=top,shape=straight': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=top,shape=outer_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=top,shape=straight': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=top,shape=straight': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=bottom,shape=outer_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=top,shape=outer_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=bottom,shape=straight': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=bottom,shape=outer_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=bottom,shape=outer_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=bottom,shape=straight': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=bottom,shape=inner_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=top,shape=straight': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=bottom,shape=outer_right': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=bottom,shape=outer_left': Unknown blockstate property: 'facing'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' missing model for variant: 'blockexpansion:cut_netherite_stairs#axis=z'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' missing model for variant: 'blockexpansion:cut_netherite_stairs#axis=x'
+[21:55:32] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' missing model for variant: 'blockexpansion:cut_netherite_stairs#axis=y'
+[21:55:36] [Render thread/INFO]: Preloaded theme textures: 73
+[21:55:36] [Render thread/INFO]: initialize EXIT, elapsed count 1 avg 8680.55ms
+[21:55:36] [Render thread/INFO]: postInitialize EXIT, elapsed count 1 avg 32.59ms
+[21:55:37] [Render thread/INFO]: [STDOUT]: (MidnightLib) Player hats successfully loaded!
+[21:55:37] [Render thread/INFO]: Loaded AmbientEngine 'basic' v2.1.5. 11 dimension(s), 8 features, 9 groups, 31 regions, 57 sounds, 4 solids and 2 biome types
+[21:55:37] [Render thread/INFO]: Loading PlayerAnimator support!
+[21:55:37] [Render thread/INFO]: Loaded Vanilla Hands items: []
+[21:55:37] [Render thread/INFO]: Loaded Auto Disable items: []
+[21:55:38] [Render thread/INFO]: Hello from hexkeys client mixin!
+[21:55:38] [Render thread/INFO]: [STDOUT]: Hello from lanishextendedstaves common mixin!
+[21:55:38] [Render thread/INFO]: Hello from hexkeys client mixin!
+[21:55:38] [Render thread/INFO]: [STDOUT]: Hello from lanishextendedstaves common mixin!
+[21:55:42] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'hextweaks:blockstates/crystallizedbookblock.json' missing model for variant: 'hextweaks:crystallizedbookblock#'
+[21:55:43] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'mimic:blockstates/mimic_lock.json' missing model for variant: 'mimic:mimic_lock#'
+[21:55:43] [Worker-ResourceReload-3/WARN]: Exception loading blockstate definition: 'oneironaut:blockstates/edified_tree_spawner.json' missing model for variant: 'oneironaut:edified_tree_spawner#'
+[21:55:47] [Worker-ResourceReload-3/WARN]: Unable to load model: 'hextweaks:crystallizedbookblock#inventory' referenced from: hextweaks:crystallizedbookblock#inventory: java.io.FileNotFoundException: hextweaks:models/item/crystallizedbookblock.json
+[21:56:20] [Worker-ResourceReload-3/WARN]: Texture magistuarmoryaddon:item/silvered_dark_maximilian_chestplate with size 16x17 limits mip level from 4 to 0
+[21:56:20] [Worker-ResourceReload-3/WARN]: minecraft:textures/atlas/blocks.png: dropping miplevel from 4 to 0, because of minimum power of two: 1
+[21:56:39] [Render thread/WARN]: Missing sound for event: minecraft:item.goat_horn.play
+[21:56:39] [Render thread/WARN]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[21:56:39] [Render thread/WARN]: Missing sound for event: naturalist:rubber_ducky_death
+[21:56:39] [Render thread/INFO]: OpenAL initialized on device OpenAL Soft on Наушники (2- JBL TUNE660NC Stereo)
+[21:56:39] [Render thread/INFO]: Initializing Sound Physics
+[21:56:39] [Render thread/INFO]: EFX Extension recognized
+[21:56:39] [Render thread/INFO]: Max auxiliary sends: 4
+[21:56:39] [Render thread/INFO]: Aux slot 1 created
+[21:56:39] [Render thread/INFO]: Aux slot 2 created
+[21:56:39] [Render thread/INFO]: Aux slot 3 created
+[21:56:39] [Render thread/INFO]: Aux slot 4 created
+[21:56:39] [Render thread/INFO]: EFX ready
+[21:56:39] [Render thread/INFO]: Sound engine started
+[21:56:40] [Render thread/INFO]: Created: 4096x4096x0 minecraft:textures/atlas/blocks.png-atlas
+[21:56:41] [Render thread/INFO]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[21:56:41] [Render thread/INFO]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[21:56:41] [Render thread/INFO]: Created: 2048x2048x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[21:56:41] [Render thread/INFO]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[21:56:41] [Render thread/INFO]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[21:56:41] [Render thread/INFO]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[21:56:41] [Render thread/INFO]: Caught error loading resourcepacks, removing all selected resourcepacks
+java.util.concurrent.CompletionException: java.lang.ExceptionInInitializerError
+	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:722) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1255.execute(class_1255.java:103) ~[client-intermediary.jar:?]
+	at net.minecraft.class_4014.method_18367(class_4014.java:68) ~[client-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1255.execute(class_1255.java:103) ~[client-intermediary.jar:?]
+	at net.minecraft.class_4014.method_18367(class_4014.java:68) ~[client-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1255.execute(class_1255.java:103) ~[client-intermediary.jar:?]
+	at net.minecraft.class_4014.method_18367(class_4014.java:68) ~[client-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1255.execute(class_1255.java:103) ~[client-intermediary.jar:?]
+	at net.minecraft.class_4014.method_18367(class_4014.java:68) ~[client-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1255.execute(class_1255.java:103) ~[client-intermediary.jar:?]
+	at net.minecraft.class_4014.method_18367(class_4014.java:68) ~[client-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1255.execute(class_1255.java:103) ~[client-intermediary.jar:?]
+	at net.minecraft.class_4014.method_18367(class_4014.java:68) ~[client-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at com.mojang.blaze3d.systems.RenderSystem.replayQueue(RenderSystem.java:211) ~[client-intermediary.jar:?]
+	at com.mojang.blaze3d.systems.RenderSystem.flipFrame(RenderSystem.java:198) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1041.method_15998(class_1041.java:315) ~[client-intermediary.jar:?]
+	at net.minecraft.class_310.method_1523(class_310.java:1205) [client-intermediary.jar:?]
+	at net.minecraft.class_310.method_1514(class_310.java:768) [client-intermediary.jar:?]
+	at net.minecraft.client.main.Main.method_44604(Main.java:244) [client-intermediary.jar:?]
+	at net.minecraft.client.main.Main.main(Main.java:51) [client-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) [fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) [fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23) [fabric-loader-0.18.4.jar:?]
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:105) [NewLaunch.jar:?]
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129) [NewLaunch.jar:?]
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70) [NewLaunch.jar:?]
+Caused by: java.lang.ExceptionInInitializerError
+	at me.pepperbell.continuity.client.model.EmissiveUnbakedModel.wrapBaked(EmissiveUnbakedModel.java:26) ~[continuity-2.0.2+1.19.jar:?]
+	at me.pepperbell.continuity.client.model.WrappingUnbakedModel.method_4753(WrappingUnbakedModel.java:52) ~[continuity-2.0.2+1.19.jar:?]
+	at net.minecraft.class_1088.method_15878(class_1088.java:481) ~[client-intermediary.jar:?]
+	at net.minecraft.class_807.method_4753(class_807.java:77) ~[client-intermediary.jar:?]
+	at net.minecraft.class_816.method_4753(class_816.java:90) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1088.method_15878(class_1088.java:481) ~[client-intermediary.jar:?]
+	at me.pepperbell.continuity.client.model.WrappingUnbakedModel.method_4753(WrappingUnbakedModel.java:49) ~[continuity-2.0.2+1.19.jar:?]
+	at net.minecraft.class_1088.method_15878(class_1088.java:481) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1088.method_4733(class_1088.java:250) ~[client-intermediary.jar:?]
+	at java.util.HashMap$KeySet.forEach(HashMap.java:1008) ~[?:?]
+	at net.minecraft.class_1088.method_18177(class_1088.java:247) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1092.method_18179(class_1092.java:67) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1092.method_18788(class_1092.java:19) ~[client-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[client-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	... 68 more
+Caused by: java.lang.NullPointerException: Cannot invoke "net.fabricmc.fabric.api.renderer.v1.Renderer.materialFinder()" because the return value of "net.fabricmc.fabric.api.renderer.v1.RendererAccess.getRenderer()" is null
+	at me.pepperbell.continuity.client.util.RenderUtil.lambda$static$0(RenderUtil.java:38) ~[continuity-2.0.2+1.19.jar:?]
+	at java.lang.ThreadLocal$SuppliedThreadLocal.initialValue(ThreadLocal.java:305) ~[?:?]
+	at java.lang.ThreadLocal.setInitialValue(ThreadLocal.java:195) ~[?:?]
+	at java.lang.ThreadLocal.get(ThreadLocal.java:172) ~[?:?]
+	at me.pepperbell.continuity.client.util.RenderUtil.getMaterialFinder(RenderUtil.java:93) ~[continuity-2.0.2+1.19.jar:?]
+	at me.pepperbell.continuity.client.model.EmissiveBakedModel.<clinit>(EmissiveBakedModel.java:35) ~[continuity-2.0.2+1.19.jar:?]
+	at me.pepperbell.continuity.client.model.EmissiveUnbakedModel.wrapBaked(EmissiveUnbakedModel.java:26) ~[continuity-2.0.2+1.19.jar:?]
+	at me.pepperbell.continuity.client.model.WrappingUnbakedModel.method_4753(WrappingUnbakedModel.java:52) ~[continuity-2.0.2+1.19.jar:?]
+	at net.minecraft.class_1088.method_15878(class_1088.java:481) ~[client-intermediary.jar:?]
+	at net.minecraft.class_807.method_4753(class_807.java:77) ~[client-intermediary.jar:?]
+	at net.minecraft.class_816.method_4753(class_816.java:90) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1088.method_15878(class_1088.java:481) ~[client-intermediary.jar:?]
+	at me.pepperbell.continuity.client.model.WrappingUnbakedModel.method_4753(WrappingUnbakedModel.java:49) ~[continuity-2.0.2+1.19.jar:?]
+	at net.minecraft.class_1088.method_15878(class_1088.java:481) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1088.method_4733(class_1088.java:250) ~[client-intermediary.jar:?]
+	at java.util.HashMap$KeySet.forEach(HashMap.java:1008) ~[?:?]
+	at net.minecraft.class_1088.method_18177(class_1088.java:247) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1092.method_18179(class_1092.java:67) ~[client-intermediary.jar:?]
+	at net.minecraft.class_1092.method_18788(class_1092.java:19) ~[client-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[client-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	... 68 more
+[21:56:41] [Render thread/INFO]: Invalidating pack caches
+[21:56:41] [Render thread/INFO]: Reloading ResourceManager: Default, Fabric Mods (Ambient Sounds (Fabric), AntiGhost, AppleSkin, BCLib, Better Combat, YUNG's Better Desert Temples, YUNG's Better Dungeons, Better End, BetterF3, YUNG's Better Nether Fortresses, YUNG's Better Jungle Temples, YUNG's Better Mineshafts, Better Nether, YUNG's Better Ocean Monuments, YUNG's Better Strongholds, YUNG's Better Witch Huts, block expansion, Blockus, Blur (Fabric), Bookshelf, CaffeineConfig, Cardinal Components API, Cardinal Components API (base), Cardinal Components API (blocks), Cardinal Components API (chunks), Cardinal Components API (entities), Cardinal Components API (items), Cardinal Components API (world saves), Cardinal Components API (scoreboard), Cardinal Components API (worlds), Cloth Config v8, Clumps, Continuity, CreativeCore (Fabric), Creeper Overhaul, True Darkness, Debugify, Dynamic FPS, EMI, Enderman Overhaul, Ephemera, Exordium, Fabric API, Fabric API Base, Fabric API Lookup API (v1), Fabric Biome API (v1), Fabric Block API (v1), Fabric BlockRenderLayer Registration (v1), Fabric Client Tags, Fabric Command API (v1), Fabric Command API (v2), Fabric Commands (v0), Fabric Containers (v0), Fabric Content Registries (v0), Fabric Convention Tags, Fabric Crash Report Info (v1), Fabric Data Generation API (v1), Fabric Dimensions API (v1), Fabric Entity Events (v1), Fabric Events Interaction (v0), Fabric Events Lifecycle (v0), Fabric Game Rule API (v1), Fabric Item API (v1), Fabric Item Groups (v0), Fabric Key Binding API (v1), Fabric Key Bindings (v0), Fabric Language Kotlin, Fabric Lifecycle Events (v1), Fabric Loot API (v2), Fabric Loot Tables (v1), Fabric Message API (v1), Fabric Mining Level API (v1), Fabric Models (v0), Fabric Networking API (v1), Fabric Networking (v0), Fabric Object Builder API (v1), Fabric Particles (v1), Fabric Recipe API (v1), Fabric Registry Sync (v0), Fabric Renderer API (v1), Fabric Renderer - Indigo, Fabric Renderer Registries (v1), Fabric Rendering Data Attachment (v1), Fabric Rendering Fluids (v1), Fabric Rendering (v0), Fabric Rendering (v1), Fabric Resource Conditions API (v1), Fabric Resource Loader (v0), Fabric Screen API (v1), Fabric Screen Handler API (v1), Fabric Sound API (v1), Fabric Textures (v0), Fabric Transfer API (v1), Fabric Transitive Access Wideners (v1), Fabric Loader, Falling Leaves, FirstPerson, Forge Config API Port, FPS Reducer, FTB Library, FTB Quests, FTB Teams, Fabric Waystones, Geckolib, GPU Tape, HexCircus, Hexal, Hex Casting, Hex Conjuring, HexGloop, Hex Keys, Hexlink, Hex Research, HexStuff, HexTweaks, Hexxy Attributes, ImmediatelyFast, IngotCraft, Iris, Item Filters, Jade, Journeymap, Just Zoom, Kanos Config, Konkrete, LambDynamicLights, Hextended Staves, LazyDFU, Lithium, Loot integration Mod, Lootr, Magic Vibe Decorations, Epic Knights Mod, Epic Knights: Addon, MidnightLib, Mimic, ModernFix, Mod Menu, Moog's Voyager Structures, Naturalist, NotEnoughAnimations, Oneironaut, o?o, Packed Up, Patchouli, PAUCAL, Pehkui, Pride Lib, Reach Entity Attributes, Reese's Sodium Options, Regions Unexplored, Satin, Seafoam's Dyeable Blocks, Serialization Hooks, Simply Swords, Epic Knights: Slavic Armory, Small Ships, Smooth Swapping, Sodium, Sodium Extra, Sound Physics Remastered, SpruceUI, Starlight, SuperMartijn642's Core Lib, Towns and Towers, Energy, TerraBlender, Terraform Wood API (v1), Trinkets, Why Not Be One Item, YetAnotherConfigLib, You're in Grave Danger, YUNG's Extras)
+[21:56:41] [Render thread/INFO]: Hello from hexkeys client mixin!
+[21:56:41] [Render thread/INFO]: [STDOUT]: Hello from lanishextendedstaves common mixin!
+[21:56:44] [Render thread/INFO]: Loaded color palette for 862 blockstates in 2621ms
+[21:56:44] [Render thread/INFO]: Loaded color palette for 862 blockstates in 206ms
+[21:56:45] [Render thread/INFO]: Loaded color palette for 862 blockstates in 159ms
+[21:56:45] [Render thread/INFO]: Loaded color palette for 862 blockstates in 159ms
+[21:56:45] [Render thread/INFO]: Loaded color palette for 862 blockstates in 189ms
+[21:56:45] [Render thread/INFO]: Loaded color palette for 862 blockstates in 156ms
+[21:56:45] [Render thread/INFO]: Loaded color palette for 862 blockstates in 139ms
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 8 in file 'minecraft:optifine/ctm/_overlays/06_end_moss/end_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 9 in file 'minecraft:optifine/ctm/_overlays/06_end_moss/end_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 10 in file 'minecraft:optifine/ctm/_overlays/06_end_moss/end_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 4 in file 'minecraft:optifine/ctm/_overlays/01_end_mycelium/end_mycelium.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 5 in file 'minecraft:optifine/ctm/_overlays/01_end_mycelium/end_mycelium.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 6 in file 'minecraft:optifine/ctm/_overlays/01_end_mycelium/end_mycelium.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 5 in file 'minecraft:optifine/ctm/_overlays/03_pink_moss/pink_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 6 in file 'minecraft:optifine/ctm/_overlays/03_pink_moss/pink_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 7 in file 'minecraft:optifine/ctm/_overlays/03_pink_moss/pink_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 4 in file 'minecraft:optifine/ctm/_overlays/08_amber_moss/amber_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 9 in file 'minecraft:optifine/ctm/_overlays/08_amber_moss/amber_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 10 in file 'minecraft:optifine/ctm/_overlays/08_amber_moss/amber_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 3 in file 'minecraft:optifine/ctm/_overlays/05_chorus_nylium/chorus_nylium.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 8 in file 'minecraft:optifine/ctm/_overlays/05_chorus_nylium/chorus_nylium.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 9 in file 'minecraft:optifine/ctm/_overlays/05_chorus_nylium/chorus_nylium.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 6 in file 'minecraft:optifine/ctm/_overlays/04_crystal_moss/crystal_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 7 in file 'minecraft:optifine/ctm/_overlays/04_crystal_moss/crystal_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 8 in file 'minecraft:optifine/ctm/_overlays/04_crystal_moss/crystal_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 4 in file 'minecraft:optifine/ctm/_overlays/02_shadow_grass/shadow_grass.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 5 in file 'minecraft:optifine/ctm/_overlays/02_shadow_grass/shadow_grass.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 6 in file 'minecraft:optifine/ctm/_overlays/02_shadow_grass/shadow_grass.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 2 in file 'minecraft:optifine/ctm/_overlays/00_cave_moss/cave_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 3 in file 'minecraft:optifine/ctm/_overlays/00_cave_moss/cave_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 4 in file 'minecraft:optifine/ctm/_overlays/00_cave_moss/cave_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:ivis_phylium' in 'matchBlocks' element 'byg:ivis_phylium' at index 10 in file 'minecraft:optifine/ctm/_overlays/07_jungle_moss/jungle_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:vermilion_sculk' in 'matchBlocks' element 'byg:vermilion_sculk' at index 11 in file 'minecraft:optifine/ctm/_overlays/07_jungle_moss/jungle_moss.properties' in pack 'Fabric Mods'
+[21:56:46] [Worker-ResourceReload-6/WARN]: Unknown block 'byg:shulkren_phylium' in 'matchBlocks' element 'byg:shulkren_phylium' at index 12 in file 'minecraft:optifine/ctm/_overlays/07_jungle_moss/jungle_moss.properties' in pack 'Fabric Mods'
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 0
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.ArrayList$SubList.get(ArrayList.java:1149)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:306)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:282)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.createFunction(MathBuilder.java:439)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:266)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:308)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:283)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseSymbolsMolang(MolangParser.java:228)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseOneLine(MolangParser.java:216)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseExpression(MolangParser.java:174)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseJson(MolangParser.java:154)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.parseExpression(JsonKeyFrameUtils.java:179)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.convertJson(JsonKeyFrameUtils.java:57)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.convertJsonToRotationKeyFrames(JsonKeyFrameUtils.java:173)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonAnimationUtils.deserializeJsonToAnimation(JsonAnimationUtils.java:278)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.file.AnimationFileLoader.loadAllAnimations(AnimationFileLoader.java:32)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.resource.GeckoLibCache.lambda$reload$0(GeckoLibCache.java:73)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.resource.GeckoLibCache.lambda$loadResources$5(GeckoLibCache.java:91)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 0
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.ArrayList$SubList.get(ArrayList.java:1149)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:306)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:282)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.createFunction(MathBuilder.java:439)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:266)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:308)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.shadowed.eliotlash.mclib.math.MathBuilder.parseSymbols(MathBuilder.java:283)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseSymbolsMolang(MolangParser.java:228)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseOneLine(MolangParser.java:216)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseExpression(MolangParser.java:174)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.core.molang.MolangParser.parseJson(MolangParser.java:154)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.parseExpression(JsonKeyFrameUtils.java:179)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.convertJson(JsonKeyFrameUtils.java:57)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonKeyFrameUtils.convertJsonToRotationKeyFrames(JsonKeyFrameUtils.java:173)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.util.json.JsonAnimationUtils.deserializeJsonToAnimation(JsonAnimationUtils.java:278)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.file.AnimationFileLoader.loadAllAnimations(AnimationFileLoader.java:32)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.resource.GeckoLibCache.lambda$reload$0(GeckoLibCache.java:73)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at knot//software.bernie.geckolib3.resource.GeckoLibCache.lambda$loadResources$5(GeckoLibCache.java:91)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622)
+[21:56:47] [Worker-ResourceReload-2/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
+[21:56:49] [Worker-ResourceReload-5/ERROR]: Using missing texture, unable to load ephemera:mob_effect/brainrot
+[21:56:49] [Worker-ResourceReload-5/ERROR]: Using missing texture, unable to load ephemera:mob_effect/brainrot_cure
+[21:56:49] [Worker-ResourceReload-2/ERROR]: Using missing texture, unable to load ephemera:mob_effect/missing
+[21:56:49] [Worker-ResourceReload-5/ERROR]: Using missing texture, unable to load ephemera:mob_effect/brainrot_prevention
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=top,shape=inner_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=bottom,shape=outer_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=top,shape=inner_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=top,shape=inner_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=bottom,shape=outer_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=top,shape=inner_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=top,shape=inner_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=bottom,shape=inner_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=top,shape=inner_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=top,shape=inner_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=bottom,shape=inner_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=bottom,shape=inner_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=bottom,shape=outer_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=top,shape=outer_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=bottom,shape=straight': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=bottom,shape=inner_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=bottom,shape=inner_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=top,shape=outer_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=bottom,shape=straight': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=top,shape=outer_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=top,shape=inner_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=top,shape=outer_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=top,shape=outer_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=top,shape=outer_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=bottom,shape=inner_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=bottom,shape=inner_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=top,shape=straight': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=top,shape=outer_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=top,shape=straight': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=top,shape=straight': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=bottom,shape=outer_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=top,shape=outer_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=bottom,shape=straight': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=west,half=bottom,shape=outer_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=east,half=bottom,shape=outer_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=bottom,shape=straight': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=bottom,shape=inner_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=north,half=top,shape=straight': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=bottom,shape=outer_right': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' in resourcepack: 'block expansion' for variant: 'facing=south,half=bottom,shape=outer_left': Unknown blockstate property: 'facing'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' missing model for variant: 'blockexpansion:cut_netherite_stairs#axis=z'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' missing model for variant: 'blockexpansion:cut_netherite_stairs#axis=x'
+[21:56:56] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'blockexpansion:blockstates/cut_netherite_stairs.json' missing model for variant: 'blockexpansion:cut_netherite_stairs#axis=y'
+[21:57:00] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'hextweaks:blockstates/crystallizedbookblock.json' missing model for variant: 'hextweaks:crystallizedbookblock#'
+[21:57:00] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'mimic:blockstates/mimic_lock.json' missing model for variant: 'mimic:mimic_lock#'
+[21:57:01] [Worker-ResourceReload-6/WARN]: Exception loading blockstate definition: 'oneironaut:blockstates/edified_tree_spawner.json' missing model for variant: 'oneironaut:edified_tree_spawner#'
+[21:57:02] [Worker-ResourceReload-6/WARN]: Unable to load model: 'hextweaks:crystallizedbookblock#inventory' referenced from: hextweaks:crystallizedbookblock#inventory: java.io.FileNotFoundException: hextweaks:models/item/crystallizedbookblock.json
